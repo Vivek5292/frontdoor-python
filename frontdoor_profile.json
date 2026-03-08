@@ -1,0 +1,25 @@
+{
+  "identifier": "frontdoor_profile",
+  "title": "Front Door Profile",
+  "icon": "Cloud",
+  "schema": {
+    "properties": {
+      "id": { "type": "string", "title": "Azure Resource ID" },
+      "location": { "type": "string", "title": "Location" },
+      "sku": { "type": "string", "title": "SKU Name" },
+      "tags": { "type": "object", "title": "Tags" },
+      "provisioning_state": { "type": "string", "title": "Provisioning State" },
+      "resource_group": { "type": "string", "title": "Resource Group" },
+      "front_door_id": { "type": "string", "title": "Front Door ID" },
+      "origin_response_timeout_seconds": {
+        "type": "number",
+        "title": "Origin Response Timeout (s)"
+      }
+    },
+    "required": []
+  },
+  "mirrorProperties": {},
+  "calculationProperties": {},
+  "aggregationProperties": {},
+  "relations": {}
+}

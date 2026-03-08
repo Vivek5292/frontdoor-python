@@ -1,0 +1,44 @@
+{
+  "identifier": "frontdoor_origin_group",
+  "title": "Front Door Origin Group",
+  "icon": "Cloud",
+  "schema": {
+    "properties": {
+      "id": { "type": "string", "title": "Azure Resource ID" },
+      "provisioning_state": { "type": "string", "title": "Provisioning State" },
+      "session_affinity_state": { "type": "string", "title": "Session Affinity State" },
+      "traffic_restoration_time_in_minutes": {
+        "type": "number",
+        "title": "Traffic Restoration Time (min)"
+      },
+      "health_probe_path": { "type": "string", "title": "Health Probe Path" },
+      "health_probe_protocol": { "type": "string", "title": "Health Probe Protocol" },
+      "health_probe_request_type": { "type": "string", "title": "Health Probe Request Type" },
+      "health_probe_interval_in_seconds": {
+        "type": "number",
+        "title": "Health Probe Interval (s)"
+      },
+      "lb_sample_size": { "type": "number", "title": "LB Sample Size" },
+      "lb_successful_samples_required": {
+        "type": "number",
+        "title": "LB Successful Samples Required"
+      },
+      "lb_additional_latency_in_milliseconds": {
+        "type": "number",
+        "title": "LB Additional Latency (ms)"
+      }
+    },
+    "required": []
+  },
+  "mirrorProperties": {},
+  "calculationProperties": {},
+  "aggregationProperties": {},
+  "relations": {
+    "frontdoor_profile": {
+      "title": "Front Door Profile",
+      "target": "frontdoor_profile",
+      "required": false,
+      "many": false
+    }
+  }
+}

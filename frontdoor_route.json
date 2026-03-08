@@ -1,0 +1,55 @@
+{
+  "identifier": "frontdoor_route",
+  "title": "Front Door Route",
+  "icon": "Cloud",
+  "schema": {
+    "properties": {
+      "id": { "type": "string", "title": "Azure Resource ID" },
+      "provisioning_state": { "type": "string", "title": "Provisioning State" },
+      "endpoint_name": { "type": "string", "title": "Endpoint Name" },
+      "forwarding_protocol": { "type": "string", "title": "Forwarding Protocol" },
+      "https_redirect": { "type": "string", "title": "HTTPS Redirect" },
+      "link_to_default_domain": { "type": "string", "title": "Link to Default Domain" },
+      "patterns_to_match": {
+        "type": "array",
+        "title": "Patterns to Match",
+        "items": { "type": "string" }
+      },
+      "supported_protocols": {
+        "type": "array",
+        "title": "Supported Protocols",
+        "items": { "type": "string" }
+      },
+      "enabled_state": { "type": "string", "title": "Enabled State" },
+      "origin_path": { "type": "string", "title": "Origin Path" },
+      "query_string_caching_behavior": {
+        "type": "string",
+        "title": "Query String Caching Behavior"
+      }
+    },
+    "required": []
+  },
+  "mirrorProperties": {},
+  "calculationProperties": {},
+  "aggregationProperties": {},
+  "relations": {
+    "frontdoor_origin_group": {
+      "title": "Origin Group",
+      "target": "frontdoor_origin_group",
+      "required": false,
+      "many": false
+    },
+    "frontdoor_profile": {
+      "title": "Front Door Profile",
+      "target": "frontdoor_profile",
+      "required": false,
+      "many": false
+    },
+    "frontdoor_domains": {
+      "title": "Custom Domains",
+      "target": "frontdoor_domain",
+      "required": false,
+      "many": true
+    }
+  }
+}

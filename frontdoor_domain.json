@@ -1,0 +1,30 @@
+{
+  "identifier": "frontdoor_domain",
+  "title": "Front Door Domain",
+  "icon": "Cloud",
+  "schema": {
+    "properties": {
+      "id": { "type": "string", "title": "Azure Resource ID" },
+      "provisioning_state": { "type": "string", "title": "Provisioning State" },
+      "hostname": { "type": "string", "title": "Host Name" },
+      "deployment_status": { "type": "string", "title": "Deployment Status" },
+      "domain_validation_state": { "type": "string", "title": "Domain Validation State" },
+      "tls_certificate_type": { "type": "string", "title": "TLS Certificate Type" },
+      "tls_minimum_tls_version": { "type": "string", "title": "TLS Minimum Version" },
+      "tls_secret_id": { "type": "string", "title": "TLS Secret ID" },
+      "azure_dns_zone_id": { "type": "string", "title": "Azure DNS Zone ID" }
+    },
+    "required": []
+  },
+  "mirrorProperties": {},
+  "calculationProperties": {},
+  "aggregationProperties": {},
+  "relations": {
+    "frontdoor_profile": {
+      "title": "Front Door Profile",
+      "target": "frontdoor_profile",
+      "required": false,
+      "many": false
+    }
+  }
+}

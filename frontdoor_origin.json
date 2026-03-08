@@ -1,0 +1,40 @@
+{
+  "identifier": "frontdoor_origin",
+  "title": "Front Door Origin",
+  "icon": "Cloud",
+  "schema": {
+    "properties": {
+      "id": { "type": "string", "title": "Azure Resource ID" },
+      "provisioning_state": { "type": "string", "title": "Provisioning State" },
+      "hostname": { "type": "string", "title": "Host Name" },
+      "http_port": { "type": "number", "title": "HTTP Port" },
+      "https_port": { "type": "number", "title": "HTTPS Port" },
+      "origin_host_header": { "type": "string", "title": "Origin Host Header" },
+      "priority": { "type": "number", "title": "Priority" },
+      "weight": { "type": "number", "title": "Weight" },
+      "enabled_state": { "type": "string", "title": "Enabled State" },
+      "enforce_certificate_name_check": {
+        "type": "boolean",
+        "title": "Enforce Certificate Name Check"
+      }
+    },
+    "required": []
+  },
+  "mirrorProperties": {},
+  "calculationProperties": {},
+  "aggregationProperties": {},
+  "relations": {
+    "frontdoor_origin_group": {
+      "title": "Origin Group",
+      "target": "frontdoor_origin_group",
+      "required": false,
+      "many": false
+    },
+    "frontdoor_profile": {
+      "title": "Front Door Profile",
+      "target": "frontdoor_profile",
+      "required": false,
+      "many": false
+    }
+  }
+}
